@@ -63,7 +63,7 @@ I enjoy working across the stack—from AI models and cybersecurity research to 
 
 <div align="center">
 <img height="170" src="https://streak-stats.demolab.com?user=suryansh00001&theme=tokyonight&hide_border=true" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suryansh00001&theme=github-compact&hide_border=true" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=suryansh00001&show=prs_merged_percentage&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
 
 </div>
 
